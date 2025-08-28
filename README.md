@@ -59,7 +59,7 @@ Este projeto demonstra como criar um sistema de ingestão e busca semântica de 
    - Adicione sua OpenAI API Key e a string de conexão do banco de dados no arquivo `.env`:
 
      ```
-     OPENAI_API_KEY=sua-api-key-da-openai
+     GOOGLE_API_KEY=sua-api-key-da-openai
      DB_CONNECTION_STRING="postgresql+psycopg2://user:password@localhost:5432/vectordb"
      ```
 
